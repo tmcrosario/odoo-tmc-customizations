@@ -11,7 +11,7 @@ Módulos complementarios de los addons del TMC.
 | ------------------------------------------------------- | ---------- | --------------------------------------------------------------------------- |
 | [`automated_backups`](automated_backups/)               | 19.0.1.0.0 | Copias de seguridad automáticas (versión simplificada de `auto_backup`)     |
 | [`remove_mail_menus`](remove_mail_menus/)               | 19.0.1.0.0 | Oculta los menús de Actividades, Conversaciones y Discuss del módulo `mail` |
-| [`remove_odoo_bindings`](remove_odoo_bindings/)         | 19.0.1.1.0 | Desactiva los vínculos con odoo.com del código estándar                     |
+| [`remove_odoo_bindings`](remove_odoo_bindings/)         | 19.0.1.1.0 | Quita los vínculos con odoo.com y el selector de compañía                   |
 | [`web_classic_form_buttons`](web_classic_form_buttons/) | 19.0.1.0.0 | Botones Guardar/Descartar con etiqueta en el formulario                     |
 | [`web_notification`](web_notification/)                 | 19.0.1.0.0 | Bandeja de notificaciones internas con campana en la barra superior         |
 

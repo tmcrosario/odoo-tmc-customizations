@@ -13,6 +13,7 @@
     "assets": {
         "web.assets_backend": [
             "remove_odoo_bindings/static/src/js/user_menu.esm.js",
+            "remove_odoo_bindings/static/src/js/company_menu.esm.js",
         ],
     },
     "installable": True,
